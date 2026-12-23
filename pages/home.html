@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Urban Plate | Demonstration restaurant</title>
+<!-- include _head.html -->
+<script type="module" src="/js/home.js"></script>
+</head>
+<body class="home">
+<!-- include _header.html -->
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>Your table, wherever you are</h1>
+      <p>Smash burgers, rice bowls and blistered pizza, cooked when you order. Pick it up or have it brought to your door.</p>
+      <a class="btn btn-light" href="/menu">Start an order</a>
+    </div>
+    <div class="hero-plates" aria-hidden="true">
+      <img class="p1" src="/images/menu/cutout-margherita-pizza.webp" alt="" width="720" height="720">
+      <img class="p2" src="/images/menu/cutout-salmon-rice-bowl.webp" alt="" width="720" height="720">
+      <img class="p3" src="/images/menu/cutout-urban-smash-burger.webp" alt="" width="720" height="720">
+      <img class="p4" src="/images/menu/cutout-spaghetti-pomodoro.webp" alt="" width="720" height="720">
+      <img class="p5" src="/images/menu/cutout-mango-sorbet.webp" alt="" width="720" height="720">
+    </div>
+  </div>
+</section>
+<section class="wrap section">
+  <div class="section-head"><h2 class="sign">House favourites</h2><a href="/menu">See the full menu</a></div>
+  <div class="dishes" id="featured" aria-live="polite"><p class="muted">Loading dishes…</p></div>
+</section>
+<section class="section band">
+  <div class="wrap">
+    <h2 class="sign">Browse the menu</h2>
+    <div class="cat-row" id="cats"></div>
+  </div>
+</section>
+<section class="wrap section visit" id="visit">
+  <h2 class="sign">Pickup, delivery and hours</h2>
+  <dl id="facts">
+    <div><dt>Pickup</dt><dd>14 Example Street, Old Docks (invented address)</dd></div>
+    <div><dt>Delivery</dt><dd data-fact="delivery">Loading…</dd></div>
+    <div><dt>Payment</dt><dd>Cash or card when you get your food. Nothing is charged online.</dd></div>
+    <div><dt>Hours</dt><dd>Every day, 11:00 to 22:00. These are sample hours; the demo takes orders at any time.</dd></div>
+  </dl>
+</section>
+</main>
+<!-- include _footer.html -->
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Menu | Urban Plate (demonstration)</title>
+<!-- include _head.html -->
+<script type="module" src="/js/menu.js"></script>
+</head>
+<body class="menu">
+<!-- include _header.html -->
+<main id="main">
+<div class="wrap menu-top">
+  <h1>Menu</h1>
+  <div class="menu-tools">
+    <label class="search"><span class="sr">Search the menu</span><input type="search" id="q" placeholder="Search dishes" autocomplete="off"></label>
+    <div class="chips" role="group" aria-label="Filter dishes">
+      <button type="button" data-tag="vegetarian" aria-pressed="false">Vegetarian</button>
+      <button type="button" data-tag="vegan" aria-pressed="false">Vegan</button>
+      <button type="button" data-tag="spicy" aria-pressed="false">Spicy</button>
+    </div>
+  </div>
+</div>
+<nav class="cat-nav" aria-label="Menu categories"><div class="wrap" id="tabs"></div></nav>
+<div class="wrap" id="menu"><p class="muted">Loading the menu…</p></div>
+<p class="wrap muted fine">Demonstration menu. Dishes and prices are invented and must not be used for allergy information.</p>
+</main>
+<!-- include _footer.html -->
+</body>
+</html>

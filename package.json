@@ -1,0 +1,25 @@
+{
+  "name": "urban-plate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Digital menu and ordering app for Urban Plate, a fictional restaurant (demonstration data only).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "seed:reset": "node --disable-warning=ExperimentalWarning scripts/reset-demo.js",
+    "admin:password": "node --disable-warning=ExperimentalWarning scripts/admin-password.js",
+    "images": "node scripts/generate-images.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js",
+    "test:e2e": "node --disable-warning=ExperimentalWarning e2e/flow.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

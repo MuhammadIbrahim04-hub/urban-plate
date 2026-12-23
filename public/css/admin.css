@@ -73,6 +73,7 @@ input[type=file]{padding:9px;font-size:.9375rem}
 .kpis div{padding:16px 18px}
 .kpis dt{font-weight:500;color:var(--muted)}
 .kpis dd{color:var(--ink);font:700 2rem/1.15 var(--sign)}
+.kpis dd.note{font:inherit}
 .kpis small{display:block;color:var(--muted);font:400 .875rem/1.35 Barlow,sans-serif;margin-top:2px}
 .seg{display:inline-flex;border:1.5px solid var(--field);border-radius:99px;overflow:hidden;background:#fff}
 .seg button{border:0;background:none;min-height:44px;padding:0 18px;font-weight:600}

@@ -43,10 +43,10 @@ export async function reportView(view, { call, say, user }) {
         <a class="btn btn-quiet" href="/api/admin/reports.csv?period=${period}&date=${date}" download>Download CSV</a></div></div>
       <h2 style="font-size:1.6rem;margin-bottom:4px">${title}</h2>
       <p class="muted" style="margin-bottom:16px">Demonstration data: ${t.demoOrders} seeded order${t.demoOrders === 1 ? '' : 's'}, ${t.orders - t.demoOrders} placed on the site.</p>
-      <dl class="kpis"><div><dt>Sales</dt><dd id="k-sales">${money(t.sales)}</dd><small>${daily ? 'Day' : 'Week'} before: ${money(r.previous.sales)}</small></div>
-        <div><dt>Orders</dt><dd id="k-orders">${t.orders}</dd><small>${daily ? 'Day' : 'Week'} before: ${r.previous.orders}</small></div>
-        <div><dt>Average order</dt><dd>${money(t.average)}</dd><small>Cancelled orders left out</small></div>
-        <div><dt>Cancelled</dt><dd>${t.cancelled}</dd><small>Worth ${money(t.cancelledValue)}</small></div></dl>
+      <dl class="kpis"><div><dt>Sales</dt><dd id="k-sales">${money(t.sales)}</dd><dd class="note"><small>${daily ? 'Day' : 'Week'} before: ${money(r.previous.sales)}</small></dd></div>
+        <div><dt>Orders</dt><dd id="k-orders">${t.orders}</dd><dd class="note"><small>${daily ? 'Day' : 'Week'} before: ${r.previous.orders}</small></dd></div>
+        <div><dt>Average order</dt><dd>${money(t.average)}</dd><dd class="note"><small>Cancelled orders left out</small></dd></div>
+        <div><dt>Cancelled</dt><dd>${t.cancelled}</dd><dd class="note"><small>Worth ${money(t.cancelledValue)}</small></dd></div></dl>
       ${!t.orders ? html`<div class="card empty"><p>No orders ${daily ? 'on this day' : 'in this week'}.</p></div>` : html`<div class="report-grid">
         <section class="card full"><h2>${daily ? 'Sales by hour' : 'Sales by day'}</h2><div class="chart"></div>
           <details><summary>Show as a table</summary><table><thead><tr><th>${daily ? 'Hour' : 'Day'}</th><th>Orders</th><th>Sales</th></tr></thead><tbody>${r.series.map((s) => html`<tr><td>${long(s.key)}</td><td>${s.orders}</td><td>${money(s.sales)}</td></tr>`)}</tbody></table></details></section>
